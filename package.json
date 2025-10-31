@@ -1,5 +1,5 @@
 {
-  "name": "@jhirono/todomcp",
+  "name": "@iflow-mcp/todoMCP",
   "version": "1.0.0",
   "description": "Microsoft Todo MCP service for Claude and Cursor",
   "main": "build/todo-index.js",
